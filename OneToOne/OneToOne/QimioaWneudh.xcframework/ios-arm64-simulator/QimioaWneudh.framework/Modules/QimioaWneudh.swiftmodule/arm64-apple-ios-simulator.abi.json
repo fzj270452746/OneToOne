@@ -1,0 +1,4207 @@
+{
+  "ABIRoot": {
+    "kind": "Root",
+    "name": "QimioaWneudh",
+    "printedName": "QimioaWneudh",
+    "children": [
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "QimioaWneudh"
+      },
+      {
+        "kind": "Import",
+        "name": "SDWebImage",
+        "printedName": "SDWebImage",
+        "declKind": "Import",
+        "moduleName": "QimioaWneudh"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "NihutusMangViewController",
+        "printedName": "NihutusMangViewController",
+        "children": [
+          {
+            "kind": "Function",
+            "name": "viewDidLoad",
+            "printedName": "viewDidLoad()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)NihutusMangViewController(im)viewDidLoad",
+            "mangledName": "$s12QimioaWneudh25NihutusMangViewControllerC11viewDidLoadyyF",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "viewDidLoad",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(nibName:bundle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NihutusMangViewController",
+                "printedName": "QimioaWneudh.NihutusMangViewController",
+                "usr": "c:@M@QimioaWneudh@objc(cs)NihutusMangViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Bundle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bundle",
+                    "printedName": "Foundation.Bundle",
+                    "usr": "c:objc(cs)NSBundle"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@QimioaWneudh@objc(cs)NihutusMangViewController(im)initWithNibName:bundle:",
+            "mangledName": "$s12QimioaWneudh25NihutusMangViewControllerC7nibName6bundleACSSSg_So8NSBundleCSgtcfc",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithNibName:bundle:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(coder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QimioaWneudh.NihutusMangViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NihutusMangViewController",
+                    "printedName": "QimioaWneudh.NihutusMangViewController",
+                    "usr": "c:@M@QimioaWneudh@objc(cs)NihutusMangViewController"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSCoder",
+                "printedName": "Foundation.NSCoder",
+                "usr": "c:objc(cs)NSCoder"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@QimioaWneudh@objc(cs)NihutusMangViewController(im)initWithCoder:",
+            "mangledName": "$s12QimioaWneudh25NihutusMangViewControllerC5coderACSgSo7NSCoderC_tcfc",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithCoder:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Required"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@QimioaWneudh@objc(cs)NihutusMangViewController",
+        "mangledName": "$s12QimioaWneudh25NihutusMangViewControllerC",
+        "moduleName": "QimioaWneudh",
+        "isOpen": true,
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIViewController",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIViewController",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "MangulaudView",
+        "printedName": "MangulaudView",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "mahsyeus",
+            "printedName": "mahsyeus",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIImageView",
+                "printedName": "UIKit.UIImageView",
+                "usr": "c:objc(cs)UIImageView"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh13MangulaudViewC8mahsyeus33_E0C9A9E459DF1802BE60E36066A454ECLLSo07UIImageD0Cvp",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC8mahsyeus33_E0C9A9E459DF1802BE60E36066A454ECLLSo07UIImageD0Cvp",
+            "moduleName": "QimioaWneudh",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "jooned",
+            "printedName": "jooned",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[QimioaWneudh.NihkuvJoon]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "NihkuvJoon",
+                    "printedName": "QimioaWneudh.NihkuvJoon",
+                    "usr": "s:12QimioaWneudh10NihkuvJoonC"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh13MangulaudViewC6jooned33_E0C9A9E459DF1802BE60E36066A454ECLLSayAA10NihkuvJoonCGvp",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC6jooned33_E0C9A9E459DF1802BE60E36066A454ECLLSayAA10NihkuvJoonCGvp",
+            "moduleName": "QimioaWneudh",
+            "isInternal": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true
+          },
+          {
+            "kind": "Var",
+            "name": "sihtKujund",
+            "printedName": "sihtKujund",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIBezierPath?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIBezierPath",
+                    "printedName": "UIKit.UIBezierPath",
+                    "usr": "c:objc(cs)UIBezierPath"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvp",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIBezierPath?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIBezierPath",
+                        "printedName": "UIKit.UIBezierPath",
+                        "usr": "c:objc(cs)UIBezierPath"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvg",
+                "mangledName": "$s12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "UIKit.UIBezierPath?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "UIBezierPath",
+                        "printedName": "UIKit.UIBezierPath",
+                        "usr": "c:objc(cs)UIBezierPath"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvs",
+                "mangledName": "$s12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvM",
+                "mangledName": "$s12QimioaWneudh13MangulaudViewC10sihtKujundSo12UIBezierPathCSgvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(frame:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MangulaudView",
+                "printedName": "QimioaWneudh.MangulaudView",
+                "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView(im)initWithFrame:",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC5frameACSo6CGRectV_tcfc",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "objc_name": "initWithFrame:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "RawDocComment"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(coder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QimioaWneudh.MangulaudView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MangulaudView",
+                    "printedName": "QimioaWneudh.MangulaudView",
+                    "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSCoder",
+                "printedName": "Foundation.NSCoder",
+                "usr": "c:objc(cs)NSCoder"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView(im)initWithCoder:",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC5coderACSgSo7NSCoderC_tcfc",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "objc_name": "initWithCoder:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Required"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "touchesBegan",
+            "printedName": "touchesBegan(_:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<UIKit.UITouch>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UITouch",
+                    "printedName": "UIKit.UITouch",
+                    "usr": "c:objc(cs)UITouch"
+                  }
+                ],
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIEvent?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIEvent",
+                    "printedName": "UIKit.UIEvent",
+                    "usr": "c:objc(cs)UIEvent"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView(im)touchesBegan:withEvent:",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC12touchesBegan_4withyShySo7UITouchCG_So7UIEventCSgtF",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "touchesBegan:withEvent:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "touchesMoved",
+            "printedName": "touchesMoved(_:with:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Set",
+                "printedName": "Swift.Set<UIKit.UITouch>",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UITouch",
+                    "printedName": "UIKit.UITouch",
+                    "usr": "c:objc(cs)UITouch"
+                  }
+                ],
+                "usr": "s:Sh"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIEvent?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIEvent",
+                    "printedName": "UIKit.UIEvent",
+                    "usr": "c:objc(cs)UIEvent"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView(im)touchesMoved:withEvent:",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC12touchesMoved_4withyShySo7UITouchCG_So7UIEventCSgtF",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "touchesMoved:withEvent:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "draw",
+            "printedName": "draw(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGRect",
+                "printedName": "CoreFoundation.CGRect",
+                "usr": "c:@S@CGRect"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView(im)drawRect:",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC4drawyySo6CGRectVF",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "drawRect:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "uuendaNihkeAeg",
+            "printedName": "uuendaNihkeAeg(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12QimioaWneudh13MangulaudViewC14uuendaNihkeAegyySdF",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC14uuendaNihkeAegyySdF",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom",
+              "RawDocComment"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "kustutaJooned",
+            "printedName": "kustutaJooned()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12QimioaWneudh13MangulaudViewC13kustutaJoonedyyF",
+            "mangledName": "$s12QimioaWneudh13MangulaudViewC13kustutaJoonedyyF",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "Preconcurrency",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@QimioaWneudh@objc(cs)MangulaudView",
+        "mangledName": "$s12QimioaWneudh13MangulaudViewC",
+        "moduleName": "QimioaWneudh",
+        "isOpen": true,
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "RawDocComment",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIView",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIView",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "__DefaultCustomPlaygroundQuickLookable",
+            "printedName": "__DefaultCustomPlaygroundQuickLookable",
+            "usr": "s:s38__DefaultCustomPlaygroundQuickLookableP",
+            "mangledName": "$ss38__DefaultCustomPlaygroundQuickLookableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "NihkuvJoon",
+        "printedName": "NihkuvJoon",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "rada",
+            "printedName": "rada",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIBezierPath",
+                "printedName": "UIKit.UIBezierPath",
+                "usr": "c:objc(cs)UIBezierPath"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvp",
+            "mangledName": "$s12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIBezierPath",
+                    "printedName": "UIKit.UIBezierPath",
+                    "usr": "c:objc(cs)UIBezierPath"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvg",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIBezierPath",
+                    "printedName": "UIKit.UIBezierPath",
+                    "usr": "c:objc(cs)UIBezierPath"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvs",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvM",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC4radaSo12UIBezierPathCvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "varv",
+            "printedName": "varv",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvp",
+            "mangledName": "$s12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvg",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvs",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvM",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC4varvSo7UIColorCvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "algneRadadeKogum",
+            "printedName": "algneRadadeKogum",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Array",
+                "printedName": "[CoreFoundation.CGPoint]",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "usr": "s:Sa"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvp",
+            "mangledName": "$s12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CoreFoundation.CGPoint]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGPoint",
+                        "printedName": "CoreFoundation.CGPoint",
+                        "usr": "c:@S@CGPoint"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvg",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[CoreFoundation.CGPoint]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "CGPoint",
+                        "printedName": "CoreFoundation.CGPoint",
+                        "usr": "c:@S@CGPoint"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvs",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvM",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC16algneRadadeKogumSaySo7CGPointVGvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "nihkeKiirus",
+            "printedName": "nihkeKiirus",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "CGPoint",
+                "printedName": "CoreFoundation.CGPoint",
+                "usr": "c:@S@CGPoint"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvp",
+            "mangledName": "$s12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 3,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvg",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "CGPoint",
+                    "printedName": "CoreFoundation.CGPoint",
+                    "usr": "c:@S@CGPoint"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvs",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvM",
+                "mangledName": "$s12QimioaWneudh10NihkuvJoonC11nihkeKiirusSo7CGPointVvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "arvutaNihutatudRadadeKogum",
+            "printedName": "arvutaNihutatudRadadeKogum(ajastus:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Double",
+                "printedName": "Swift.Double",
+                "usr": "s:Sd"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12QimioaWneudh10NihkuvJoonC26arvutaNihutatudRadadeKogum7ajastusySd_tF",
+            "mangledName": "$s12QimioaWneudh10NihkuvJoonC26arvutaNihutatudRadadeKogum7ajastusySd_tF",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "NihkuvJoon",
+                "printedName": "QimioaWneudh.NihkuvJoon",
+                "usr": "s:12QimioaWneudh10NihkuvJoonC"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12QimioaWneudh10NihkuvJoonCACycfc",
+            "mangledName": "$s12QimioaWneudh10NihkuvJoonCACycfc",
+            "moduleName": "QimioaWneudh",
+            "implicit": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "s:12QimioaWneudh10NihkuvJoonC",
+        "mangledName": "$s12QimioaWneudh10NihkuvJoonC",
+        "moduleName": "QimioaWneudh",
+        "isOpen": true,
+        "declAttributes": [
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "QimioaWneudh"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "QimioaWneudh"
+      },
+      {
+        "kind": "Function",
+        "name": "Cnatangsiis",
+        "printedName": "Cnatangsiis(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Optional",
+            "printedName": "Swift.String?",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "usr": "s:Sq"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh11CnatangsiisySSSgSSF",
+        "mangledName": "$s12QimioaWneudh11CnatangsiisySSSgSSF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Var",
+        "name": "kFUguansg",
+        "printedName": "kFUguansg",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:12QimioaWneudh9kFUguansgSSvp",
+        "mangledName": "$s12QimioaWneudh9kFUguansgSSvp",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "isLet": true,
+        "hasStorage": true
+      },
+      {
+        "kind": "Var",
+        "name": "kLaigeyufan",
+        "printedName": "kLaigeyufan",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:12QimioaWneudh11kLaigeyufanSSvp",
+        "mangledName": "$s12QimioaWneudh11kLaigeyufanSSvp",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "isLet": true,
+        "hasStorage": true
+      },
+      {
+        "kind": "Var",
+        "name": "kShiajianyuhss",
+        "printedName": "kShiajianyuhss",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "String",
+            "printedName": "Swift.String",
+            "usr": "s:SS"
+          }
+        ],
+        "declKind": "Var",
+        "usr": "s:12QimioaWneudh14kShiajianyuhssSSvp",
+        "mangledName": "$s12QimioaWneudh14kShiajianyuhssSSvp",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "HasInitialValue",
+          "HasStorage",
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "isLet": true,
+        "hasStorage": true
+      },
+      {
+        "kind": "Function",
+        "name": "Yanxialudoyeu",
+        "printedName": "Yanxialudoyeu()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh13YanxialudoyeuyyF",
+        "mangledName": "$s12QimioaWneudh13YanxialudoyeuyyF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "Gurenlaifangsysu",
+        "printedName": "Gurenlaifangsysu()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh16GurenlaifangsysuyyF",
+        "mangledName": "$s12QimioaWneudh16GurenlaifangsysuyyF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "Wojianshanshai",
+        "printedName": "Wojianshanshai(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Hanqiqies",
+            "printedName": "QimioaWneudh.Hanqiqies",
+            "usr": "s:12QimioaWneudh9HanqiqiesV"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh14WojianshanshaiyyAA9HanqiqiesVF",
+        "mangledName": "$s12QimioaWneudh14WojianshanshaiyyAA9HanqiqiesVF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "BujiaunaNomoyansg",
+        "printedName": "BujiaunaNomoyansg(_:)",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Void",
+            "printedName": "()"
+          },
+          {
+            "kind": "TypeNominal",
+            "name": "Hanqiqies",
+            "printedName": "QimioaWneudh.Hanqiqies",
+            "usr": "s:12QimioaWneudh9HanqiqiesV"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh17BujiaunaNomoyansgyyAA9HanqiqiesVF",
+        "mangledName": "$s12QimioaWneudh17BujiaunaNomoyansgyyAA9HanqiqiesVF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Duoshauyr",
+        "printedName": "Duoshauyr",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "vwew",
+            "printedName": "vwew",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9DuoshauyrV4vwewSiSgvp",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV4vwewSiSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9DuoshauyrV4vwewSiSgvg",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV4vwewSiSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "vwqwe",
+            "printedName": "vwqwe",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9DuoshauyrV5vwqweSSSgvp",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV5vwqweSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9DuoshauyrV5vwqweSSSgvg",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV5vwqweSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fiiee",
+            "printedName": "fiiee",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9DuoshauyrV5fiieeSaySSGSgvp",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV5fiieeSaySSGSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9DuoshauyrV5fiieeSaySSGSgvg",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV5fiieeSaySSGSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "country",
+            "printedName": "country",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Huansxisuhs",
+                    "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs",
+                    "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9DuoshauyrV7countryAC11HuansxisuhsVSgvp",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV7countryAC11HuansxisuhsVSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 3,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Huansxisuhs",
+                        "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs",
+                        "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9DuoshauyrV7countryAC11HuansxisuhsVSgvg",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV7countryAC11HuansxisuhsVSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "Huansxisuhs",
+            "printedName": "Huansxisuhs",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "code",
+                "printedName": "code",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV4codeSSvp",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV11HuansxisuhsV4codeSSvp",
+                "moduleName": "QimioaWneudh",
+                "declAttributes": [
+                  "HasStorage"
+                ],
+                "fixedbinaryorder": 0,
+                "isLet": true,
+                "hasStorage": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV4codeSSvg",
+                    "mangledName": "$s12QimioaWneudh9DuoshauyrV11HuansxisuhsV4codeSSvg",
+                    "moduleName": "QimioaWneudh",
+                    "implicit": true,
+                    "declAttributes": [
+                      "Transparent"
+                    ],
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(code:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Huansxisuhs",
+                    "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs",
+                    "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV4codeAESS_tcfc",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV11HuansxisuhsV4codeAESS_tcfc",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "init_kind": "Designated"
+              },
+              {
+                "kind": "Constructor",
+                "name": "init",
+                "printedName": "init(from:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Huansxisuhs",
+                    "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs",
+                    "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Decoder",
+                    "printedName": "any Swift.Decoder",
+                    "usr": "s:s7DecoderP"
+                  }
+                ],
+                "declKind": "Constructor",
+                "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV4fromAEs7Decoder_p_tKcfc",
+                "mangledName": "$s12QimioaWneudh9DuoshauyrV11HuansxisuhsV4fromAEs7Decoder_p_tKcfc",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "throwing": true,
+                "init_kind": "Designated"
+              }
+            ],
+            "declKind": "Struct",
+            "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV11HuansxisuhsV",
+            "moduleName": "QimioaWneudh",
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Decodable",
+                "printedName": "Decodable",
+                "usr": "s:Se",
+                "mangledName": "$sSe"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(vwew:vwqwe:fiiee:country:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Duoshauyr",
+                "printedName": "QimioaWneudh.Duoshauyr",
+                "usr": "s:12QimioaWneudh9DuoshauyrV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Huansxisuhs",
+                    "printedName": "QimioaWneudh.Duoshauyr.Huansxisuhs",
+                    "usr": "s:12QimioaWneudh9DuoshauyrV11HuansxisuhsV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12QimioaWneudh9DuoshauyrV4vwew5vwqwe5fiiee7countryACSiSg_SSSgSaySSGSgAC11HuansxisuhsVSgtcfc",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV4vwew5vwqwe5fiiee7countryACSiSg_SSSgSaySSGSgAC11HuansxisuhsVSgtcfc",
+            "moduleName": "QimioaWneudh",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Duoshauyr",
+                "printedName": "QimioaWneudh.Duoshauyr",
+                "usr": "s:12QimioaWneudh9DuoshauyrV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12QimioaWneudh9DuoshauyrV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s12QimioaWneudh9DuoshauyrV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "QimioaWneudh",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12QimioaWneudh9DuoshauyrV",
+        "mangledName": "$s12QimioaWneudh9DuoshauyrV",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "Hanqiqies",
+        "printedName": "Hanqiqies",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "bfwew",
+            "printedName": "bfwew",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV5bfwewSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV5bfwewSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV5bfwewSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV5bfwewSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "oeiix",
+            "printedName": "oeiix",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV5oeiixSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV5oeiixSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV5oeiixSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV5oeiixSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "laoieu",
+            "printedName": "laoieu",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6laoieuSiSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6laoieuSiSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 2,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.Int?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6laoieuSiSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6laoieuSiSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "kfkjej",
+            "printedName": "kfkjej",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6kfkjejSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6kfkjejSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 3,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6kfkjejSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6kfkjejSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "sdfkea",
+            "printedName": "sdfkea",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6sdfkeaSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6sdfkeaSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 4,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6sdfkeaSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6sdfkeaSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "ruchua",
+            "printedName": "ruchua",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6ruchuaSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6ruchuaSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 5,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6ruchuaSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6ruchuaSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "taixnus",
+            "printedName": "taixnus",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV7taixnusSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV7taixnusSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 6,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV7taixnusSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV7taixnusSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "fyului",
+            "printedName": "fyului",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6fyuluiSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6fyuluiSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 7,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6fyuluiSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6fyuluiSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "mantes",
+            "printedName": "mantes",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6mantesSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6mantesSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 8,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6mantesSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6mantesSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "oasie",
+            "printedName": "oasie",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV5oasieSSSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV5oasieSSSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 9,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "Swift.String?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV5oasieSSSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV5oasieSSSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "piansy",
+            "printedName": "piansy",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6piansySaySSGSgvp",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6piansySaySSGSgvp",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "HasStorage",
+              "RawDocComment"
+            ],
+            "fixedbinaryorder": 10,
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "[Swift.String]?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Array",
+                        "printedName": "[Swift.String]",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "String",
+                            "printedName": "Swift.String",
+                            "usr": "s:SS"
+                          }
+                        ],
+                        "usr": "s:Sa"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh9HanqiqiesV6piansySaySSGSgvg",
+                "mangledName": "$s12QimioaWneudh9HanqiqiesV6piansySaySSGSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "declAttributes": [
+                  "Transparent"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(bfwew:oeiix:laoieu:kfkjej:sdfkea:ruchua:taixnus:fyului:mantes:oasie:piansy:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Hanqiqies",
+                "printedName": "QimioaWneudh.Hanqiqies",
+                "usr": "s:12QimioaWneudh9HanqiqiesV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.Int?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "[Swift.String]?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Array",
+                    "printedName": "[Swift.String]",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "String",
+                        "printedName": "Swift.String",
+                        "usr": "s:SS"
+                      }
+                    ],
+                    "usr": "s:Sa"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12QimioaWneudh9HanqiqiesV5bfwew5oeiix6laoieu6kfkjej6sdfkea6ruchua7taixnus6fyului6mantes5oasie6piansyACSSSg_AOSiSgA7OSaySSGSgtcfc",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV5bfwew5oeiix6laoieu6kfkjej6sdfkea6ruchua7taixnus6fyului6mantes5oasie6piansyACSSSg_AOSiSgA7OSaySSGSgtcfc",
+            "moduleName": "QimioaWneudh",
+            "implicit": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(from:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Hanqiqies",
+                "printedName": "QimioaWneudh.Hanqiqies",
+                "usr": "s:12QimioaWneudh9HanqiqiesV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Decoder",
+                "printedName": "any Swift.Decoder",
+                "usr": "s:s7DecoderP"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:12QimioaWneudh9HanqiqiesV4fromACs7Decoder_p_tKcfc",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV4fromACs7Decoder_p_tKcfc",
+            "moduleName": "QimioaWneudh",
+            "implicit": true,
+            "throwing": true,
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Function",
+            "name": "encode",
+            "printedName": "encode(to:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Encoder",
+                "printedName": "any Swift.Encoder",
+                "usr": "s:s7EncoderP"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:12QimioaWneudh9HanqiqiesV6encode2toys7Encoder_p_tKF",
+            "mangledName": "$s12QimioaWneudh9HanqiqiesV6encode2toys7Encoder_p_tKF",
+            "moduleName": "QimioaWneudh",
+            "implicit": true,
+            "throwing": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:12QimioaWneudh9HanqiqiesV",
+        "mangledName": "$s12QimioaWneudh9HanqiqiesV",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Decodable",
+            "printedName": "Decodable",
+            "usr": "s:Se",
+            "mangledName": "$sSe"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Encodable",
+            "printedName": "Encodable",
+            "usr": "s:SE",
+            "mangledName": "$sSE"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "Function",
+        "name": "Mierensyu",
+        "printedName": "Mierensyu()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh9MierensyuSbyF",
+        "mangledName": "$s12QimioaWneudh9MierensyuSbyF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Function",
+        "name": "Xiaotansg",
+        "printedName": "Xiaotansg()",
+        "children": [
+          {
+            "kind": "TypeNominal",
+            "name": "Bool",
+            "printedName": "Swift.Bool",
+            "usr": "s:Sb"
+          }
+        ],
+        "declKind": "Func",
+        "usr": "s:12QimioaWneudh9XiaotansgSbyF",
+        "mangledName": "$s12QimioaWneudh9XiaotansgSbyF",
+        "moduleName": "QimioaWneudh",
+        "declAttributes": [
+          "AccessControl"
+        ],
+        "funcSelfKind": "NonMutating"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "QimioaWneudh"
+      },
+      {
+        "kind": "Import",
+        "name": "WebKit",
+        "printedName": "WebKit",
+        "declKind": "Import",
+        "moduleName": "QimioaWneudh"
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "JielunsjavViewController",
+        "printedName": "JielunsjavViewController",
+        "children": [
+          {
+            "kind": "Var",
+            "name": "pinagai",
+            "printedName": "pinagai",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QimioaWneudh.Hanqiqies?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hanqiqies",
+                    "printedName": "QimioaWneudh.Hanqiqies",
+                    "usr": "s:12QimioaWneudh9HanqiqiesV"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvp",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 0,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "QimioaWneudh.Hanqiqies?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Hanqiqies",
+                        "printedName": "QimioaWneudh.Hanqiqies",
+                        "usr": "s:12QimioaWneudh9HanqiqiesV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvg",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "QimioaWneudh.Hanqiqies?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Hanqiqies",
+                        "printedName": "QimioaWneudh.Hanqiqies",
+                        "usr": "s:12QimioaWneudh9HanqiqiesV"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvs",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvM",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC7pinagaiAA9HanqiqiesVSgvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "anbaisnYujas",
+            "printedName": "anbaisnYujas",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebView",
+                    "printedName": "WebKit.WKWebView",
+                    "usr": "c:objc(cs)WKWebView"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvp",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvp",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "declAttributes": [
+              "HasInitialValue",
+              "Preconcurrency",
+              "Custom",
+              "HasStorage"
+            ],
+            "fixedbinaryorder": 1,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "WebKit.WKWebView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WKWebView",
+                        "printedName": "WebKit.WKWebView",
+                        "usr": "c:objc(cs)WKWebView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvg",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvg",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "WebKit.WKWebView?",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "WKWebView",
+                        "printedName": "WebKit.WKWebView",
+                        "usr": "c:objc(cs)WKWebView"
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvs",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvs",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvM",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC12anbaisnYujasSo05WKWebD0CSgvM",
+                "moduleName": "QimioaWneudh",
+                "implicit": true,
+                "isOpen": true,
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "viewDidLoad",
+            "printedName": "viewDidLoad()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)viewDidLoad",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC11viewDidLoadyyF",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "viewDidLoad",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "viewDidLayoutSubviews",
+            "printedName": "viewDidLayoutSubviews()",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)viewDidLayoutSubviews",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC21viewDidLayoutSubviewsyyF",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "viewDidLayoutSubviews",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(_:decidePolicyFor:decisionHandler:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKNavigationAction",
+                "printedName": "WebKit.WKNavigationAction",
+                "usr": "c:objc(cs)WKNavigationAction"
+              },
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(WebKit.WKNavigationActionPolicy) -> ()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKNavigationActionPolicy",
+                    "printedName": "WebKit.WKNavigationActionPolicy",
+                    "usr": "c:@E@WKNavigationActionPolicy"
+                  }
+                ]
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)webView:decidePolicyForNavigationAction:decisionHandler:",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC03webD0_15decidePolicyFor15decisionHandlerySo05WKWebD0C_So18WKNavigationActionCySo0mnH0VctF",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "objc_name": "webView:decidePolicyForNavigationAction:decisionHandler:",
+            "declAttributes": [
+              "ObjC",
+              "Preconcurrency",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webView",
+            "printedName": "webView(_:createWebViewWith:for:windowFeatures:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "WebKit.WKWebView?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "WKWebView",
+                    "printedName": "WebKit.WKWebView",
+                    "usr": "c:objc(cs)WKWebView"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebViewConfiguration",
+                "printedName": "WebKit.WKWebViewConfiguration",
+                "usr": "c:objc(cs)WKWebViewConfiguration"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKNavigationAction",
+                "printedName": "WebKit.WKNavigationAction",
+                "usr": "c:objc(cs)WKNavigationAction"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWindowFeatures",
+                "printedName": "WebKit.WKWindowFeatures",
+                "usr": "c:objc(cs)WKWindowFeatures"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)webView:createWebViewWithConfiguration:forNavigationAction:windowFeatures:",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC03webD0_09createWebD4With3for14windowFeaturesSo05WKWebD0CSgAI_So0mD13ConfigurationCSo18WKNavigationActionCSo08WKWindowL0CtF",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "objc_name": "webView:createWebViewWithConfiguration:forNavigationAction:windowFeatures:",
+            "declAttributes": [
+              "ObjC",
+              "Preconcurrency",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "webViewDidClose",
+            "printedName": "webViewDidClose(_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "WKWebView",
+                "printedName": "WebKit.WKWebView",
+                "usr": "c:objc(cs)WKWebView"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)webViewDidClose:",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC03webD8DidCloseyySo05WKWebD0CF",
+            "moduleName": "QimioaWneudh",
+            "isOpen": true,
+            "objc_name": "webViewDidClose:",
+            "declAttributes": [
+              "ObjC",
+              "Preconcurrency",
+              "Custom"
+            ],
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Var",
+            "name": "shouldAutorotate",
+            "printedName": "shouldAutorotate",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(py)shouldAutorotate",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC16shouldAutorotateSbvp",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "shouldAutorotate",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)shouldAutorotate",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC16shouldAutorotateSbvg",
+                "moduleName": "QimioaWneudh",
+                "overriding": true,
+                "isOpen": true,
+                "objc_name": "shouldAutorotate",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "supportedInterfaceOrientations",
+            "printedName": "supportedInterfaceOrientations",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIInterfaceOrientationMask",
+                "printedName": "UIKit.UIInterfaceOrientationMask",
+                "usr": "c:@E@UIInterfaceOrientationMask"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(py)supportedInterfaceOrientations",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC30supportedInterfaceOrientationsSo26UIInterfaceOrientationMaskVvp",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "isOpen": true,
+            "objc_name": "supportedInterfaceOrientations",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIInterfaceOrientationMask",
+                    "printedName": "UIKit.UIInterfaceOrientationMask",
+                    "usr": "c:@E@UIInterfaceOrientationMask"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)supportedInterfaceOrientations",
+                "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC30supportedInterfaceOrientationsSo26UIInterfaceOrientationMaskVvg",
+                "moduleName": "QimioaWneudh",
+                "overriding": true,
+                "isOpen": true,
+                "objc_name": "supportedInterfaceOrientations",
+                "declAttributes": [
+                  "Dynamic",
+                  "ObjC"
+                ],
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(nibName:bundle:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "JielunsjavViewController",
+                "printedName": "QimioaWneudh.JielunsjavViewController",
+                "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Swift.String?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "Foundation.Bundle?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bundle",
+                    "printedName": "Foundation.Bundle",
+                    "usr": "c:objc(cs)NSBundle"
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)initWithNibName:bundle:",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC7nibName6bundleACSSSg_So8NSBundleCSgtcfc",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithNibName:bundle:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Override"
+            ],
+            "init_kind": "Designated"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(coder:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "QimioaWneudh.JielunsjavViewController?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "JielunsjavViewController",
+                    "printedName": "QimioaWneudh.JielunsjavViewController",
+                    "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "NSCoder",
+                "printedName": "Foundation.NSCoder",
+                "usr": "c:objc(cs)NSCoder"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController(im)initWithCoder:",
+            "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC5coderACSgSo7NSCoderC_tcfc",
+            "moduleName": "QimioaWneudh",
+            "overriding": true,
+            "implicit": true,
+            "objc_name": "initWithCoder:",
+            "declAttributes": [
+              "Dynamic",
+              "ObjC",
+              "Preconcurrency",
+              "Custom",
+              "Required"
+            ],
+            "init_kind": "Designated"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:@M@QimioaWneudh@objc(cs)JielunsjavViewController",
+        "mangledName": "$s12QimioaWneudh24JielunsjavViewControllerC",
+        "moduleName": "QimioaWneudh",
+        "isOpen": true,
+        "declAttributes": [
+          "Preconcurrency",
+          "Custom",
+          "AccessControl",
+          "ObjC"
+        ],
+        "superclassUsr": "c:objc(cs)UIViewController",
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "UIKit.UIViewController",
+          "UIKit.UIResponder",
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "UITraitChangeObservable",
+            "printedName": "UITraitChangeObservable",
+            "usr": "s:5UIKit23UITraitChangeObservableP",
+            "mangledName": "$s5UIKit23UITraitChangeObservableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          }
+        ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UIColor",
+        "printedName": "UIColor",
+        "children": [
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(hex:alpha:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "UIColor",
+                "printedName": "UIKit.UIColor",
+                "usr": "c:objc(cs)UIColor"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:So7UIColorC12QimioaWneudhE3hex5alphaABSi_14CoreFoundation7CGFloatVtcfc",
+            "mangledName": "$sSo7UIColorC12QimioaWneudhE3hex5alphaABSi_12CoreGraphics7CGFloatVtcfc",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "Convenience"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          },
+          {
+            "kind": "Constructor",
+            "name": "init",
+            "printedName": "init(hexString:alpha:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "UIKit.UIColor?",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "UIColor",
+                    "printedName": "UIKit.UIColor",
+                    "usr": "c:objc(cs)UIColor"
+                  }
+                ],
+                "usr": "s:Sq"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "CGFloat",
+                "printedName": "CoreGraphics.CGFloat",
+                "hasDefaultArg": true,
+                "usr": "s:14CoreFoundation7CGFloatV"
+              }
+            ],
+            "declKind": "Constructor",
+            "usr": "s:So7UIColorC12QimioaWneudhE9hexString5alphaABSgSS_14CoreFoundation7CGFloatVtcfc",
+            "mangledName": "$sSo7UIColorC12QimioaWneudhE9hexString5alphaABSgSS_12CoreGraphics7CGFloatVtcfc",
+            "moduleName": "QimioaWneudh",
+            "declAttributes": [
+              "Convenience"
+            ],
+            "isFromExtension": true,
+            "init_kind": "Convenience"
+          }
+        ],
+        "declKind": "Class",
+        "usr": "c:objc(cs)UIColor",
+        "moduleName": "UIKit",
+        "isOpen": true,
+        "intro_iOS": "2.0",
+        "objc_name": "UIColor",
+        "declAttributes": [
+          "Available",
+          "ObjC",
+          "SynthesizedProtocol",
+          "NonSendable",
+          "Sendable",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_ExpressibleByColorLiteral",
+            "printedName": "_ExpressibleByColorLiteral",
+            "usr": "s:s26_ExpressibleByColorLiteralP",
+            "mangledName": "$ss26_ExpressibleByColorLiteralP"
+          }
+        ]
+      }
+    ],
+    "json_format_version": 8
+  },
+  "ConstValues": [
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 339,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 516,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 739,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 911,
+      "length": 15,
+      "value": "\"NIHUTUSLOODUS\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 961,
+      "length": 21,
+      "value": "\"Avenir-BlackOblique\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 990,
+      "length": 2,
+      "value": "32"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 1196,
+      "length": 10,
+      "value": "\"SKOOR: 0\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "StringLiteral",
+      "offset": 1241,
+      "length": 14,
+      "value": "\"Avenir-Black\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 1263,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "Array",
+      "offset": 9001,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "Array",
+      "offset": 13795,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13872,
+      "length": 3,
+      "value": "-20"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13878,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13923,
+      "length": 3,
+      "value": "-20"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/NihutusMangViewController.swift",
+      "kind": "IntegerLiteral",
+      "offset": 13929,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/Shuaafeis.swift",
+      "kind": "StringLiteral",
+      "offset": 528,
+      "length": 46,
+      "value": "\"CxcXExBZTEwCEwpNDhpOChNNCgxMFVFMChNNCRAMDQ==\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/Shuaafeis.swift",
+      "kind": "StringLiteral",
+      "offset": 681,
+      "length": 82,
+      "value": "\"CxcXExBZTExVWlNRAAFVBgFRU1sBUVcCBQUGVFdQVwJNDgwACAITCk0KDEwMDQ0XBhFMGgoEBgQaBhY=\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/Shuaafeis.swift",
+      "kind": "StringLiteral",
+      "offset": 856,
+      "length": 82,
+      "value": "\"CxcXExBZTEwRAhRNBAoXCxYBFhAGEQAMDRcGDRdNAAwOTAkHFgkCTAwNBkwOAgoNTCEGDBEITRMNBA==\""
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/Shuaafeis.swift",
+      "kind": "FloatLiteral",
+      "offset": 6564,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/Shuaafeis.swift",
+      "kind": "FloatLiteral",
+      "offset": 6859,
+      "length": 3,
+      "value": "1.0"
+    },
+    {
+      "filePath": "\/Users\/hades\/Desktop\/Code\/10\/1027-1\/QimioaWneudh\/QimioaWneudh\/JielunsjavViewController.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2727,
+      "length": 5,
+      "value": "false"
+    }
+  ]
+}
